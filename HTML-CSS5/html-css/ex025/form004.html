@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        h1 {
+            text-align: center;
+        }    
+    </style>
+</head>
+<body>
+    <h1>Exemplo de Formulário</h1>
+    <form action="cadastro.php" method="get" autocomplete="on">
+<fieldset>
+    <legend>Dados Pessoais </legend>
+
+        <p>
+            <label for="inome">Nome:</label>
+            <input type="text" name="nome" id="inome" minlength="10" maxlength="30" required>
+        </p>
+    
+        <p>
+            <label for="iemail">E-mail: </label>
+            <input type="email" name="email" id="iemail" autocomplete="email" required>
+        </p>
+    
+        <p>
+            <label for="itel">Telefone:</label>
+            <input type="tel" name="tel" id="itel" autocomplete="tel" required>
+            <!-- Estudar expressões regulares (RegEx)
+             pattern=""-->
+        
+        </p>
+</fieldset>
+
+    <P>
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Limpar">
+    </P>
+    </form>
+</body>
+</html>
+
+<!-- Formulários com telefone e e-mail
+* input do tipo email -> Usamos este input, lógicamente para que seja acrescentado um e-mail na caixa. Este input reconhece uma configuração de e-mail com @ apenas. Se for necessário ter algum tipo de controle por exemplo, se o e-mail existe e etc, se orienta fazer por JS
+<input type="email"
+
+* input do tipo telefone -> Usamos este input, para acrescentar um telefone na caixa. Este input reconhece expecificamente telefones , onde podemos utilizar o controlador pattern para definir o formato que será aceito.
+Estudar expressões regulares (RegEx)
+<input type="tel"
+
+* fieldset -> Neste controlador, podemos criar uma caixa envolta do formulário, deixando-o em evidência do restante do conteúdo.
+
+* legend -> Podemos colocar uma legenda no fomrmulário
+-->
