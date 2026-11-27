@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+<body>
+    <h1>Exemplo de formulário</h1>
+    <form action="cadastro.php" method="get" autocomplete="on">
+        <fieldset>
+            <legend>Sexo</legend>
+            <input type="radio" name="sexo" id="isxmas" value="M" checked> <label for="isxmas">Masculino</label><br>
+
+            <input type="radio" name="sexo" id="isxfem" value="F"><label for="isxfem">Feminino</label>
+        </fieldset>
+        <fieldset>
+            <legend>Esportes favoritos</legend>
+            <input type="checkbox" name="futebol" id="ifut" checked><label for="ifut">Futebol</label><br>
+
+            <input type="checkbox" name="basquete" id="ibas"><label for="ibas">Basquete</label><br>
+
+            <input type="checkbox" name="natacao" id="inas"><label for="inas">Natação</label><br>
+
+            <input type="checkbox" name="tenis" id="iten"><label for="iten">Tênis</label>
+        </fieldset>
+
+        <p>
+            <input type="submit" value="Enviar">
+            <input type="reset" value="Limpar">
+        </p>
+
+
+
+    </form>
+</body>
+</html>
+
+<!-- Checkbox e Radio button em HTML
+
+* Input do tipo radio -> Cria uma caixa  de seleção arredondado.
+Obs: Existindo mais de um input tipo radio, é necessário que o NAME seja o mesmo para ambos os inputs, para que seja possível marcar apenas uma opção. Usando como exemplo a seleção de sexo masc ou fem, não tem como uma pessoa ser os dois, então no input é necessário colocar o mesmo name (sexo), para que seja possível selecionar apenas uma. Caso contrário vai funcionar igual o checkbox, sendo possível marcar uma ou miaos opções
+<input type="radio" name="sexo" id="isxfem"
+
+* Checked -> Podemos usar está opção para definir como padrão já selecionado, seja um checkbox ou um radio
+<input type="radio" name="sexo" id="isxmas" checked>
+
+Lembrando que como padrão precisamos colocar um label dentro do input, para funcionar como uma forma de acessibilidade e até mesmo para usuários que tiverem acesso ao formulário pro mobile, onde se precisa tornar a experiência do mesmo mais facil ao tentar selecionar uma caixa
+
+* Input do tipo checkbox -> Cria uma caixa de seleção
+-->
