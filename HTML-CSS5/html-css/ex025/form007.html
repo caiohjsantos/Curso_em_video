@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+<body>
+    <H1>Exemplo de Formulário
+        <form action="cadastro.php" method="post" mautocomplete="on">
+            <p>
+                <label for="iest">Estado</label>
+                <select name="estado" id="iest">
+
+                    <optgroup label="Resgião Sudeste">
+                        <option value="MG">Minas Gerais</option>
+                        <option value="RJ">Rio de Janeiro</option>
+                        <option value="SP" selected>São Paulo</option>
+                    </optgroup>
+
+                    <optgroup label="Região Nordeste">
+                        <option value="PE">Pernambuco</option>
+                        <option value="MA">Maranhão</option>
+                        <option value="RN">Rio grande do Norte</option>
+
+                    </optgroup>
+                </select>
+            </p>
+
+            <p>
+                <label for="iprof">Profissão</label>
+                <input type="text" name="prof" id="iprof" list="lstprof">
+                <datalist id="lstprof">
+                    <option>Administrador</option>
+                    <option>Contabilista</option>
+                    <option>Desenvolvedor</option>
+                    <option>Professor</option>
+                </datalist>
+            </p>
+
+            <p>
+                <label for="imsg">Mensagem</label><br>
+                <textarea name="msg" id="imsg" cols="30" rows="10"></textarea>
+            </p>
+
+            <p>
+                <input type="submit" value="Enviar">
+                <input type="reset" value="Limpar">
+                <input type="file" name="" id="">
+            </p>
+
+        </form>
+    </H1>
+</body>
+</html>
+
+<!-- Select, datalist e textarea em HTML
+* select e option –> Usados para criar listas suspensas, ideais para selecionar itens de um conjunto pré-definido, como os estados do Brasil. O professor demonstra como organizar opções em grupos (optgroup), configurar um valor inicial selecionado e facilitar a escolha do usuário, proporcionando maior controle e melhor experiência na interface.
+
+* datalist –> Permite criar caixas de texto com sugestões, onde o usuário pode digitar livremente ou escolher entre opções previamente definidas, como profissões. Guanabara mostra como associar a caixa de texto ao datalist usando o atributo list, permitindo flexibilidade e praticidade no preenchimento de formulários.
+
+* textarea –> Um campo de texto multilinha, ideal para mensagens ou comentários. A aula detalha como configurar quantidade de colunas e linhas, garantir que o conteúdo seja enviado corretamente usando o método POST e tratar observações sobre limitações de tamanho de dados, oferecendo instruções claras para evitar problemas comuns.
+Obs: Textarea, não existe limite maximo de letras.
+
+* Input do tipo file -> Para enviar arquivos(fotos e etc)
+-->
