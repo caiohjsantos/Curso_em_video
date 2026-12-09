@@ -1,0 +1,28 @@
+@charset "UFT-8";
+/* Estilos para Impressora*/ 
+
+*{
+    margin: 10px;
+    padding: 10px;
+}
+
+html{
+    font-family: 'Courier New', Courier, monospace; /* Formatação sugerida para impressão */
+    font-size: 1.5em;
+    line-height: 1.5em;
+}
+
+menu{
+    display: none;   /* Tirar a aba de menu */
+}
+
+article{
+    width: 100%;
+}
+
+article::after{  /* Utilizado o pseudo-elemento :: after para fazer com que a mensagem possa aparecer depois do article. 
+    content -> Para escrever a frase */
+    content: 'Este aritigo foi desenvolvido e impressora com meu desenvolvimento';
+    font-size: 0.5em;
+}
+
